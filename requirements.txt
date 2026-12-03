@@ -1,0 +1,23 @@
+
+# ResumeIQ - Project Dependencies
+
+# Web application
+streamlit>=1.35.0
+
+# Data processing
+pandas>=2.0.0
+
+# Data visualization
+matplotlib>=3.7.0
+
+# PDF resume extraction
+PyMuPDF>=1.24.0
+
+# PDF report generation
+fpdf2>=2.7.9
+
+# Semantic AI embeddings
+sentence-transformers>=3.0.0
+
+# Cosine similarity calculation
+scikit-learn>=1.4.0

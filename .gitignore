@@ -1,0 +1,56 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+secrets.toml
+*.pem
+*.key
+
+# Resume files and private datasets
+uploads/
+uploaded_resumes/
+resumes/
+sample_resumes/
+private_data/
+*.pdf
+*.doc
+*.docx
+
+# Generated files
+*.log
+*.tmp
+temp/
+tmp/
+exports/
+generated_reports/
+
+# Testing and development
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.vscode/
+.idea/
+
+# Model cache
+.cache/
