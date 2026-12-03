@@ -1,5 +1,12 @@
 
 # ResumeIQ-AI
+### 🚀 Live Demo
+
+**Try ResumeIQ-AI here:**
+
+[🌐 Launch ResumeIQ-AI Application](https://resumeiq-ai-atsresumescreening.streamlit.app/)
+
+**GitHub Repository:** [ResumeIQ-AI](https://github.com/saravakotacharan/ResumeIQ-AI)
 
 ### AI-Powered Intelligent Resume Screening & Career Recommendation System
 
